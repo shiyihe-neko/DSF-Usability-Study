@@ -1,0 +1,372 @@
+participantId,task,format,answer,start_time,end_time,duration_sec,help_count,search_count,copy_count,paste_count
+64457bc906c125cebd4bf66b,writing-task-NL,json5,"""My life is very monotonous, "" the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike. 
+And, in consequence, 
+I am a little bored. But if you tame me, it will be as if the
+sun came to dhine on
+my life.",1746559541303,1746559656705,115.402,0,0,0,0
+6697c8b6d9d7baa7edd8c4d3,writing-task-NL,hjson,"""My life is very monotonos,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745931386482,1745931539730,153.248,0,0,0,0
+67e25388d573ec2d5f1c8442,writing-task-NL,yaml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746144598943,1746144889999,291.056,0,0,0,0
+67e5cf90b79d0874e1cf16b0,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746143936801,1746144261203,324.402,0,0,0,0
+67d00f24466a67ba7e41228e,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I huntchicken; men hunt me. All the chickens are just alike, and all the men are just alike And, in consequence, I am a little bored. But if you tame me, It will be as if the sun came to shine on my life.",1745929112623,1745929415679,303.056,0,0,0,0
+66475d6f7b27e4443ef0d031,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike. And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine on
+my life",1744920982595,1744921088654,106.059,0,0,0,0
+6672d878f68b9e349b56e871,writing-task-NL,toml,"my life is very monotous,the fox said.""i hunt chickens;men hunt me.All the chickens are just alike,and all the the men are just alike. And, in consequence,",1746143513587,1746143824196,310.609,0,0,0,0
+67f5bb69760b211cdfe8021c,writing-task-NL,jsonc,"""My life is monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746149393386,1746149540584,147.198,0,0,0,0
+67e571bef6af7ecd9c29ad72,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt
+            chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+                  And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                    sun came to shine on
+                        my life. ",1746143588797,1746143993722,404.925,0,0,0,0
+60f1f1d4ac991a259b83f603,writing-task-NL,json,"""My life is very monotonous,""the fox said. ""l hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequences, l am a little bored. But if you tame me, it will be as if the sun came to shine on my life. ",1746231163851,1746231437720,273.869,0,0,0,0
+678f0bb28ec3307e4f1afb78,writing-task-NL,hjson,"""My life is monotonous,"" the fox said. ""I hunt chickens; menhunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746143595872,1746143826806,230.934,0,0,0,0
+669b961e1c9cf30a26bb57d2,writing-task-NL,xml,"""My life is very monotous,"" the fox said. ""I hunt chickens;men hunt me. All the chickens are just alike, and all the men are just alike. And, in concequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on mhy life,",1746231279089,1746231465789,186.7,0,0,0,0
+673c13c9d37c8a73bc80b8ce,writing-task-NL,json,"""My life is very monotonous"" the fox said. ""I hunt chicken; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746144568176,1746144767337,199.161,0,0,0,0
+66992f58a7964f557fc75f58,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life. ",1744920949902,1744921070102,120.2,0,0,0,0
+60721c2da01b3a616edba9a7,writing-task-NL,xml,"""My life is very monotonous,"" the fox said. ""I hunt 
+chickens; men hunt me. All 
+the chickens are just alike, and all the men are just alike. 
+And, in consequence, 
+I am a little bored. 
+But if you tame me, it will be as if the 
+sun came to shine on 
+my life.",1745929448352,1745929687858,239.506,0,0,0,0
+673e43cc760355e9e4f042a3,writing-task-NL,json5,"""My life is very monotonous,""the fox said. ""I hunt 
+             chickens; men hunt me. All 
+the chickens are just alike, and all the men are just alike.
+                  And, in consequence,
+I am a little bored. But if you tame me, it will be as if the 
+                   sun came to shine on 
+                          my life.",1746560882262,1746561651193,768.931,0,0,0,0
+60a0b744298c64d46b63e893,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine one
+my life.",1746521387178,1746521521003,133.825,0,0,0,0
+67dc19c31078d1581e39e75a,writing-task-NL,yaml,"""My life is monotonous,"" the fox said. "" I hunt chickens: men hunt me. All the chickens are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746143702658,1746143897184,194.526,0,0,0,0
+678bad003d15e6aba1ee5a5d,writing-task-NL,jsonc,"""My life is very monotonous,"" the fox said. ""I hunt 
+         chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+              And, in the consequence,
+I am a little bored. But if you tame me, it will be as if the
+          sun came to shine on
+                my life.",1746384096599,1746384793195,696.596,0,0,0,0
+66cdfebcb908ea2717d06b6c,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746143492324,1746143637540,145.216,0,0,0,0
+67f0c5d37f91ceae5cb3b318,writing-task-NL,jsonc,"""My life is monotonous,""the fox said. "" I hunt 
+          chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+          And, in consequences,
+I am a little bored. But if you tame me, it will be as if the 
+          sun came to shine on
+                 my life.",1746143528131,1746143952474,424.343,0,0,0,0
+56cb8858edf8da000b6df354,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746391267301,1746391350733,83.432,0,0,0,0
+67aee0dfad3492b61a9ba0eb,writing-task-NL,jsonc,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746149146268,1746149483610,337.342,0,0,0,0
+667971a555af1f83d3f29ae7,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746494550050,1746494663817,113.767,0,0,0,0
+5c6414540821d30001046198,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. 
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1747340355838,1747340484547,128.709,0,0,0,0
+6788c1c724c24dc56b08790a,writing-task-NL,json5,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike.And, in cinsequence, I am alittle bored. But if you tame me, it will be as if the sun came to shine on my life.",1746527786205,1746528024407,238.202,0,0,0,0
+67adb520391eb17f214a50b4,writing-task-NL,yaml,"    ""My life is very monotonous,"" the fox said. ""I hunt
+                chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+                    And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                    sun came to shine on
+                            my life.",1746143847288,1746144386107,538.819,0,0,0,0
+67d95269b47464c18da766ca,writing-task-NL,xml,"""My life is very monotonous"", the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are justs alike. And, in consequence, I am a little bored But if you tame me, it will be as if the sun came to shine on my life.",1746148706124,1746149014580,308.456,0,0,0,0
+64275e53f51a5ed4f6b7d019,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. but if you tame me, it will be as if the
+sun came to shine on
+my life.",1746144011345,1746144081352,70.007,0,0,0,0
+6734346ca8e90c2da6fb4509,writing-task-NL,jsonc,"""My life is very monotonous,"" the fox said. ""I Hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike.  And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.  ",1747334388912,1747334540344,151.432,0,0,0,0
+66049694dfb8828a8f3dce70,writing-task-NL,yaml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life. ",1745928985499,1745929175396,189.897,0,0,0,0
+67ab214c2cde1be7c45535ac,writing-task-NL,jsonc,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored.But if you tame me, it will be as if the sun came to shine on my life.",1745932046913,1745932249704,202.791,0,0,0,0
+607728dc0b4f8590b94ae57c,writing-task-NL,jsonc,"    ""My life is very monotonous,"" the fox said. ""I hunt
+                chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+                    And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                    sun came to shine on
+                            my life.",1746383450942,1746383586530,135.588,0,0,0,0
+667c18ace97ab6869cb1c50e,writing-task-NL,hjson,"The fox is bored of always doing the same thing and wants to be tamed to do something different.
+The fox wants to do something different
+The fox is bored
+",1746384862943,1746385044554,181.611,0,0,0,3
+667ac09492ea0caadf488520,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746488142435,1746488435738,293.303,0,0,0,0
+6740ae39809389d7da9de209,writing-task-NL,xml,"''My life is very monotonous,'' the fos said. ''I hunt chickens; men hunt me. All the chickens are just alike, and aal the men are just alike. And, in consequence, I am a little bored. But it tame me, it will be as if the sun came to shine on my life.",1746143663594,1746143954826,291.232,0,0,0,0
+67c246023b44ca64d40ae45a,writing-task-NL,json5,"""My life is very monotonous,""the fox said.""I hunt chickens;men hunt me. All the chickens are just alike. And, in consequence, I am a little bored. Butif you tame, it will beas if the sun came to shine on my life.",1745939124136,1745940086310,962.174,0,0,0,0
+67debe02a893eea51e8d02f2,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745929133945,1745929312425,178.48,0,0,0,0
+673d0377254c407e5da57f97,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746384388495,1746384613392,224.897,0,0,0,0
+62fd14d7b1e0729dc8aadb79,writing-task-NL,xml,"""My life is very monoonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in conseqence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746487604168,1746487721441,117.273,0,0,0,0
+5dafea4de40355001651fa2f,writing-task-NL,jsonc,"My life is very monotonous, the fox said. I hunt chickens;men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745928958902,1745929204374,245.472,0,0,0,0
+6787e4bd2bf9557a90208f03,writing-task-NL,yaml,"""My life is very monotonous,""the fox said.""I hunt 
+             chickens; men hunt me. All 
+the chickens are just alike, and all the men are just alike, 
+                  And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                  sun came to shine on
+                        my life.",1746386253695,1746386618268,364.573,0,0,0,0
+5e8a5a892f6f027054a83d88,writing-task-NL,toml,"""My life is very monotonous,"" the fox siad. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383798801,1746383956723,157.922,0,0,0,0
+67e4920c40c9561040ca01d0,writing-task-NL,xml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a littled bored. But if you tame me, it will be as if the sun came to shine on my life.",1745929059708,1745929322632,262.924,0,0,0,0
+615200d54efc832849db2259,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383427170,1746383768570,341.4,0,0,0,0
+67f184a3b82990251abd1592,writing-task-NL,yaml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me.All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383650927,1746383907103,256.176,0,0,0,0
+67bf88cc763aae600b429a3e,writing-task-NL,toml,"""My life is very monotonous,""the fox said. ""I hunt chickens; men hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine on
+my life.",1746149861525,1746150186324,324.799,0,0,0,0
+67a754a5c8614c52a939d87b,writing-task-NL,hjson,"""My life is very monotomous,""the fox said. ""I hunt chickens;  men hunt me.  All the chickens are alike, and all the men are just alike. And in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life
+",1746148901224,1746149658434,757.21,0,0,0,0
+60fce3df91350150e2e88423,writing-task-NL,yaml,"""My life is very monotonous,"" the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, all the men are just alike. 
+And, in consequence, 
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine on
+my life. ",1744920699908,1744920864615,164.707,0,0,0,0
+67d29234dbfdb6668d124115,writing-task-NL,yaml,"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ""My life is very monotonus"", the fox said ""I hunt
+                chicken; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+                 An,in consequence,
+I am little bored. But if you tame me, it will be as if the
+                  sun came to shine on
+                          mylife
+",1746148775766,1746149249601,473.835,0,0,0,0
+65cf6d8a589a67afcab54e6f,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine on
+my life.",1746383469778,1746383645741,175.963,0,0,0,0
+672d98919cc177d28c204e76,writing-task-NL,json5,"""My life is very monotonous,"" te fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine on
+my life.",1744920602903,1744920731545,128.642,0,0,0,0
+66b0d065329001a04e5ae671,writing-task-NL,json,"    ""My life is very monotonous,"" the fox said. ""I hunt
+             chickens; men hunt me.All
+the chickens are just alike, and all the man are just alike.
+                  And, in consequence,
+ I am a little bored. But if you tame me, it will be as if the
+                    sun came to shine on
+                          my life.",1746521611854,1746521930338,318.484,0,0,0,0
+67f1a4f8dd44e7cd5adffa29,writing-task-NL,json5,"""My life is very monotonous."" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life. ",1746386944009,1746387182975,238.966,0,0,0,0
+5e3b5fa9255e7a37bc841135,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746390105286,1746390318696,213.41,0,0,0,0
+677c52fe648cd68583dd3b1e,writing-task-NL,xml,"""My life is very monotonous,"" the fox said. ""I hunt
+             chickens; men hunt me. All
+the chickens are just alike, and all the men aer just alike.
+                  And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                   sun came to shine on
+                         my life.",1746143447455,1746143807627,360.172,0,0,0,0
+5d30dfa68b1523000134878f,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt chickens;men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745928906990,1745929003369,96.379,0,0,0,0
+671a519900a99ebc15a67672,writing-task-NL,yaml,"
+
+
+
+
+
+
+
+
+
+
+
+
+
+     ""My life is very monotonous,"" the fox said. ""I hunt 
+                  chickens; men hunt me. All
+    the chickens are just alike,and all the men are just alike.
+                      And, in consequence,
+     I am a little bored. But if you tame me, it will be as if the
+                        sun came to shine on 
+                              my life.",1746387580467,1746388638940,1058.473,0,0,0,0
+672ca6c0324ac26cdc0dd298,writing-task-NL,json5,"my days are a flat landscape,the fox said. i chase hens, the men chase me. each chicken a copy of the other last, each man a mirror image. a dull rhythm, this. but if you tame me, it would be like dawn breaking over my world.",1746522374780,1746522739219,364.439,1,0,0,0
+67d7fa657f5ac0292a291a38,writing-task-NL,hjson,"""My life is very monotonous'""the fox said.""I hunt chickens;men hunt me. All the chickens are just alike,and all the men are just alike. I am a little bored. But if you tame me, it will be as is the sun came to shine on my life.",1746143972396,1746144326870,354.474,0,0,0,0
+677d185800ab83d1b0185d82,writing-task-NL,jsonc,"""My life is very monotonous"" the fox said. ""I hunt
+            chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+                 And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                   sun came to shine on
+                         my life.",1746147837033,1746148408038,571.005,0,0,0,0
+5b68c9eb87af310001584803,writing-task-NL,json5,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383335992,1746383518310,182.318,0,0,0,0
+6784ff2095dd9b97e969b01f,writing-task-NL,jsonc,"""My life is very monotonous,""the foxsaid.""i hunt chickens;men hunt me. All the chickens are just alike, and all the men are just alike. An, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746389314812,1746389609170,294.358,0,0,0,0
+67eff2b1a264260e948a4d14,writing-task-NL,xml,"""My life is very monotonous,"" the fox said. ""I hunt chickens,'men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, i am a little bored. Butif you tame me, it will be as if the sun came to shine on my life.",1746388808534,1746389095186,286.652,0,0,0,0
+5ecc71c95c92c2000a9e9a19,writing-task-NL,jsonc,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746231162211,1746231260608,98.397,0,0,0,0
+61267b828ead584bcf092e35,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746232499348,1746232828204,328.856,0,0,0,0
+6501c0a2e788b5556c24569d,writing-task-NL,xml,"""My life is very monotonous"", the fox said. ""I hunt
+chicken; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+sun came to shine on
+my life.",1746525993072,1746526247280,254.208,0,0,0,0
+637d8ca00150ac6e71a34ec9,writing-task-NL,yaml,"My life is very monotonous,""the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. Butif you tame me, it will be as if the
+sun came to shine on
+my life.",1746143505753,1746143649023,143.27,0,0,0,0
+67cb01a82dda2577eb6ee320,writing-task-NL,json,"""My life is very monotnous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, andall the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746391479878,1746391812783,332.905,0,0,0,0
+67e17bac09359e09118892b4,writing-task-NL,json5,"human and animals are not the same , some animalaneatings each other as meal that was very different to human being, hyinee eat lion so that was fediculothat's is a stfediculothat'srfediculothat'srage ",1746146217486,1746146428101,210.615,0,0,0,0
+6606b31155457e4f162ecf5a,writing-task-NL,json5,"""My life is very monotonous,"" the fox said. ""I hunt 
+               chickens; men hunt me. All 
+the chickens are just alike, and all the men are just alike.
+                 And, in consequence,
+I am a little bored. But if you tame me, it will be as if              the sun came to shine on     
+                      my life.",1746547397428,1746547658441,261.013,0,0,0,0
+63e5b3e89a3823139cb9d35e,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746549607830,1746549809404,201.574,0,0,0,0
+66bb6b7e0ccbed81f3ed30a8,writing-task-NL,xml,"my life is very monotonous, "" the fox said. ""I hunt chickens; men hun me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383522677,1746383659735,137.058,0,0,0,0
+6753746b1f8827e2bd586bf0,writing-task-NL,xml,"
+     ""My life is very monotonouus,"" the fox said. ""I hunt
+                 chickens; men hunt me. All
+    the chickens are just alike, and all the men are just alike.
+                   And, in consequence,
+    I am a little bored. But if you tame me, it will be as if the
+                   sun came to shine on
+                        my life.
+                ",1746383499571,1746383755880,256.309,0,0,0,0
+67cd944859dabbd1d4552d39,writing-task-NL,json,"My life is very monotonous, ""the fox said. I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383901213,1746384084380,183.167,0,0,0,0
+57c357770e6a1f00015f6038,writing-task-NL,json,"""My life is very monotonous,"" the fox said. I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am a little bored. But if you tame me, it will be as if the 
+sun came to shine on
+my life. ",1746383343580,1746383458746,115.166,0,0,0,0
+67e7cdfb2d3c81d83ccef700,writing-task-NL,xml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745929107717,1745929311255,203.538,0,0,1,0
+67d188bcc201cc08eac23f92,writing-task-NL,json5,"
+
+
+
+                ""My life is very monotonous,the fox said.I hunt
+                          chickens;men hunt me.All
+                  the chickens are just alike,and all men are just alike
+                          And, in consequence,
+                  I am a little bored.But if you tame me,it will be as if the
+                          sun came to shine on
+                             my life.",1746144753438,1746145189463,436.025,0,0,0,0
+67f3619e16d4ca195fbd1bd0,writing-task-NL,yaml,"{""quote"":{
+""speaker"": ""the fox"",
+""content"": [
+""My life is very monotonous."",
+""I hunt chickens ; men hunt me."",
+""All the chickens are just alike, and all the men are just alike."",
+""And, in consequence, I am a little bored."",
+""But if you tame me, it will be as if the sun came to shine on my life.""",1746159365628,1746159805784,440.156,0,0,0,0
+66781db404eab5e142f849d9,writing-task-NL,jsonc,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little boredd. But if you tame me, it will be as if the sun came to shine on my life.",1746496709412,1746496999432,290.02,0,0,0,0
+667c2175b570aa694ce2f63c,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746394325401,1746394466531,141.13,0,0,0,0
+67d1283c8f6169900d0072d2,writing-task-NL,yaml,"""My life is very monotonous,""the fox said.""I hunt chickens; men hunt me.All the chickens are just alike,and all the men are just alike.And,in consequence,I am a little  bored.But if youu ttame me,it will be as if thhe sun came to shine on my life.",1745932703193,1745934299223,1596.03,0,0,0,0
+5f29eff59714081a3594a331,writing-task-NL,json,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746143760461,1746143916433,155.972,0,0,0,0
+65be552ceed6a0595fa1feb5,writing-task-NL,json,"""My life is very monotonoud,"" the fox said. ""I hunt chickens; men haunt me. All the chickens are just like, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746383524063,1746383734084,210.021,0,0,0,0
+6577a27da9f5297d49f38e6f,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt
+            chickens; men hunt me. ALl
+the chickens are just alike, and all the men are just alike.
+                And, in consequence,
+I am a little bored. But if you tame me, it will be as if the
+                sun came to shine on
+                      my life.",1746155819197,1746156112278,293.081,0,0,0,0
+67eefd0739d752c54dd52686,writing-task-NL,toml,"MY LIFE is very monotonous the fox said i hunt chickens men hunt me. All the chickens are just alike and all the men are just alike And, in consequence, I am a litte bored. BUT IF YIU TAME ME, IT WIL BE AS IF THE SUN CAME TO SHINE ON MY LIFE.",1746149152780,1746149333761,180.981,0,0,0,0
+67e12acb51605ac16c227598,writing-task-NL,jsonc,"""My life is very monotonous,""the fox said.""i hunt chickens;men hunt me.All the chickens are just alike,and all the men are just alike.And,in consequence,I am a little bored.But if you tame me,it will be as if the sun came to shine on my life.",1746143818892,1746144133372,314.48,0,0,0,0
+67d9788747176969d8d0fa1d,writing-task-NL,hjson,"""My life is very monotonous,"" the fox said. ""I hunt 
+chickens; men hunt me. All 
+the chickens are just alike, and all the men are just alike. 
+And, in consequence, 
+I am a little bored. But if you tame me, it will be as if the 
+sun came to shine on my 
+life.",1746383655120,1746384157208,502.088,0,0,1,0
+669a84e18da4349ece0ea67c,writing-task-NL,xml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens aew just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, I will be as if the sun came to shine on my life.",1746529116170,1746529329693,213.523,0,0,0,0
+67d548b5aa5737666a77a6d2,writing-task-NL,json5,"""My life is very monotonous,"" the fox said. ""I hunt 
+              chicken; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+                  And, in consequence,
+I am little bored. But if you tame me, it will be as if the
+                 sun came to shine on
+                        my life",1746145442824,1746146081594,638.77,0,0,0,0
+67ab57e88fd0774428bd1f32,writing-task-NL,xml,"My life is very monotonous"", the fox said.""I hunt chickens,men hunt me. All the chickens are just alike. And, in consequencw,I am a little bored. But If you tame me It will be as if the sun came to shine on my life.",1746147653550,1746147947677,294.127,0,0,0,0
+667983594f7d5d70a78c6e5a,writing-task-NL,json,"""My is very monotonous,""the fox said.""I hunt chickens are;men hunt me.All the chickens are just alike,and all men are just alike.And ,in consequence,I am little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746143794320,1746144192623,398.303,0,0,0,0
+67f913a9b5c79e960807c7e3,writing-task-NL,yaml,"""My life is very monotonous, "" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745931863851,1745932034712,170.861,0,0,0,0
+672003022f1b667a20157c45,writing-task-NL,yaml,"""My life is very monotonouse,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745928786763,1745928909549,122.786,0,0,0,0
+671b65fe04c301eb14263ba5,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746145505267,1746145739066,233.799,0,0,0,0
+6787d648d7b1963c661f9443,writing-task-NL,json5,"""My life is very monotonous"" the fox said.""s""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746152321182,1746152674156,352.974,0,0,0,0
+66a9285501ac98053902d481,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am little bored. But if you tame me, it will be as if the
+sun came to shine on 
+my life.",1746383343240,1746383443989,100.749,0,0,0,0
+66a662a0a709312db9de01f2,writing-task-NL,jsonc,"""My life is very monotonous,"" said the fox. I hunt
+             chickens; men hunt me. All 
+the chickens are just alike, and all the men are just alike.
+             And, in consenquance,
+I am a little bored. But if you tame me, it will be as if the 
+             sun came to shine on
+                       my life.",1746156297076,1746156544325,247.249,0,0,0,0
+66b246951b9aefec80b7158a,writing-task-NL,json,"""My life is very monotonous,""the fox said.""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence,  I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1746230459425,1746230578812,119.387,0,0,0,0
+5d766978f47e6200019a2acf,writing-task-NL,yaml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike. And, in consequence,
+I am a little bored. But if you tame me, it will be as if the sun came to shine on
+my life.",1745928882295,1745929040221,157.926,0,0,0,0
+677d32c679491be18090225b,writing-task-NL,xml,"""My life is very monotonous,"" the fox said.""I hunt chicken;men hunt me.All the chickens are alike,and all men are alike .And ,in consequence,I am a little bored.But if you tame me,it will be as if the sun came to shine on my life.",1746487707142,1746488165146,458.004,0,0,0,0
+67d163e7b7bcc1e9718e01da,writing-task-NL,json5,"""quote"":{
+""Speaker"": ""the fox"",
+""content"": [
+""My life is very monotonous."",
+""I hunt chickens; men hunt me."",
+""All the chickens are just alike, and all the men are just alike"",
+""And , in consequence, i am a little bored."",
+""But if you tame me, it will be as if the sun came to shine on my life.""",1745929571200,1745930316014,744.814,0,0,0,0
+665c5d94303fdf202ac9ded0,writing-task-NL,toml,"""My life is very monotonous"", the fox said. ""I hunt
+chickens; men hunt me. All
+the chickens are just alike, and all the men are just alike.
+And, in consequence,
+I am little bored. But if you tame me, it will be as if the 
+sun came to shine on 
+my life.",1747339394158,1747339562119,167.961,0,0,0,0
+67ab650c320eccf6141d4010,writing-task-NL,jsonc,"""My life is very monotonous, ""the  fox said.""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequences, I am a little bored. But if you tame me, it will be as ifthe sun came to shine on my life.",1746144342414,1746144910065,567.651,0,0,0,0
+65fad673a546ab14baf2f8d3,writing-task-NL,json5,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life.",1745928877449,1745929134173,256.724,0,0,0,0
+67f1c7bd6f1c4a3d8deae02f,writing-task-NL,toml,"""My life is very monotonous,"" the fox said. ""I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life. ",1746143547272,1746143826156,278.884,0,0,0,0
+67adb27bd5f5776fcb16da62,writing-task-NL,hjson,"My life is very monotonous, the fox said. I hunt chickens; men hunt me. All the chickens are just alike, and all the men are just alike. And, in consequence, I am a little bored. But if tame me, it will be as if the sun come to shine on my life.",1746144235420,1746144610421,375.001,0,0,0,0
+6675c40cdc52b37294f0514e,writing-task-NL,hjson,"{''quote'' : 
+''speaker'': ""the fox said''
+''text'':""My life is very monotonous. I hunt chicknen; men hunt me. All the chickens are just alike, amd in consequence, I am a little bored. But if you tame me, it will be as if the sun came to shine on my life."" }",1746231634413,1746232346847,712.434,0,0,0,0
